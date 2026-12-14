@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100e19">
-  <meta name="description" content="DigiDreamDev is an independent Android app and game studio based in Morocco. Explore AstroLens, LunoGrid, and ScanSpend.">
+  <meta name="theme-color" content="#090e1a">
+  <meta name="description" content="DigiDreamDev is an independent studio in Morocco building responsive websites, custom business mobile apps, and original Android apps and games.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="DigiDreamDev — Independent App &amp; Game Studio">
-  <meta property="og:description" content="Android apps and games from an independent studio in Morocco.">
+  <meta property="og:title" content="DigiDreamDev — Web &amp; Mobile Development Studio">
+  <meta property="og:description" content="Responsive websites, custom business mobile apps, and original Android products.">
   <meta property="og:url" content="https://digidreamdev.github.io/">
   <meta property="og:image" content="https://digidreamdev.github.io/digidreamdev-logo.png">
   <meta property="og:image:alt" content="DigiDreamDev studio logo">
   <link rel="canonical" href="https://digidreamdev.github.io/">
-  <title>DigiDreamDev — Independent App &amp; Game Studio</title>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="styles.css">
+  <title>DigiDreamDev — Web &amp; Mobile Development Studio</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -23,160 +25,152 @@
       "sameAs": ["https://play.google.com/store/apps/dev?id=9113152413869140221"]
     }
   </script>
-  <style>
-    :root {
-      color-scheme: dark;
-      --canvas: #100e19;
-      --surface: #191624;
-      --ink: #f7f3ff;
-      --muted: #c1b8d0;
-      --accent: #d6c5ff;
-      --line: #383245;
-      --width: 72rem;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
-    a { color: inherit; text-underline-offset: .22em; }
-    a:hover { color: var(--accent); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-    h1, h2, h3, p { margin: 0; }
-    h1, h2, h3 { line-height: 1.08; letter-spacing: -.045em; }
-    h2 { font-size: clamp(2.25rem, 5vw, 4.1rem); }
-    p { color: var(--muted); }
-    .wrap { width: min(var(--width), calc(100% - 3rem)); margin-inline: auto; }
-    .skip { position: absolute; left: 1rem; top: 1rem; z-index: 2; transform: translateY(-200%); }
-    .skip:focus { transform: none; }
-    .header { border-bottom: 1px solid var(--line); }
-    .topbar, .footer-bar { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; padding-block: 1rem; }
-    .brand { text-decoration: none; font-weight: 750; letter-spacing: -.04em; font-size: 1.2rem; }
-    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; }
-    nav a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--muted); text-decoration: none; font-size: .92rem; }
-    .hero { display: grid; grid-template-columns: 1.03fr 1fr; align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(3rem, 8vw, 7rem); }
-    .eyebrow { display: flex; align-items: center; gap: .55rem; color: var(--accent); font-size: .76rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
-    .eyebrow::before { content: ''; width: .55rem; height: .55rem; background: var(--accent); border-radius: 50%; box-shadow: 0 0 1.25rem #ae90ff80; }
-    h1 { margin-block: 1rem; font-size: clamp(3.1rem, 7.4vw, 6.8rem); letter-spacing: -.075em; }
-    h1 span { display: block; color: var(--accent); }
-    .intro { font-size: clamp(1rem, 1.8vw, 1.17rem); max-width: 33rem; }
-    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; padding: .72rem 1.1rem; border: 1px solid var(--line); border-radius: .65rem; text-decoration: none; font-weight: 700; }
-    .button.primary { background: var(--accent); color: var(--canvas); border-color: transparent; }
-    .button.primary:hover { background: #ede2ff; }
-    .art { display: grid; place-items: center; aspect-ratio: 5 / 4; overflow: hidden; border: 1px solid #f8f5ff; border-radius: 1.25rem; background: radial-gradient(ellipse at 35% 22%, #fff, #eeeaf9); }
-    .art img { display: block; width: 100%; height: 100%; object-fit: contain; }
-    .section { padding-block: clamp(2.8rem, 6vw, 4.8rem); border-top: 1px solid var(--line); }
-    .section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.8rem; }
-    .section-head a, .card a { font-size: .92rem; font-weight: 650; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-    .card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); }
-    .card-art { display: grid; place-items: center; min-height: 9rem; border-bottom: 1px solid var(--line); }
-    .orbit { background: radial-gradient(ellipse at 50% 100%, #56427f, #211a3d 68%); color: #e4d6ff; }
-    .puzzle { background: radial-gradient(ellipse at 50% 100%, #265751, #152f32 68%); color: #b5f2d8; }
-    .receipt { background: radial-gradient(ellipse at 50% 100%, #704531, #332138 68%); color: #ffcfaf; }
-    .symbol { display: grid; place-items: center; width: 4.35rem; height: 4.35rem; border: 1px solid currentColor; border-radius: 1rem; font: 2.15rem/1 system-ui, sans-serif; box-shadow: 0 .65rem 2rem #100e1980; }
-    .card-content { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 1.25rem; gap: .65rem; }
-    .category { color: var(--accent); font-size: .74rem; font-weight: 650; letter-spacing: .09em; text-transform: uppercase; }
-    .card h3 { font-size: 1.55rem; }
-    .card-content p { margin-bottom: .5rem; }
-    .card-content a { margin-top: auto; padding-block: .5rem; }
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3.5rem; }
-    .split h2 { margin-bottom: .9rem; font-size: clamp(2rem, 4vw, 3rem); }
-    .split p { max-width: 38ch; }
-    .support-links { display: flex; flex-wrap: wrap; gap: .6rem 1.3rem; margin-top: 1rem; }
-    footer { border-top: 1px solid var(--line); }
-    .footer-bar { font-size: .87rem; }
-    @media (max-width: 49rem) {
-      .hero { grid-template-columns: 1fr; }
-      .art { max-width: 37rem; width: 100%; }
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    @media (max-width: 34rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .topbar { gap: .25rem 1rem; }
-      .grid, .split { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
 </head>
 <body id="top">
-  <a class="skip button primary" href="#main">Skip to content</a>
-  <header class="header">
-    <div class="wrap topbar">
-      <a class="brand" href="#top">DigiDreamDev</a>
+  <a class="skip button button-primary" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Digi<span>Dream</span>Dev</a>
       <nav aria-label="Main navigation">
-        <a href="#work">Apps &amp; games</a>
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
         <a href="#studio">Studio</a>
-        <a href="#support">Support</a>
       </nav>
+      <a class="button button-outline header-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main class="wrap" id="main">
-    <section class="hero" aria-labelledby="headline">
-      <div>
-        <p class="eyebrow">Independent studio · Morocco</p>
-        <h1 id="headline">Made for <span>curious minds.</span></h1>
-        <p class="intro">DigiDreamDev builds Android apps and games for exploring space, solving puzzles, and keeping track of everyday spending.</p>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Independent web &amp; mobile studio</p>
+        <h1 id="hero-title">Websites that connect.<br><span>Apps that work.</span></h1>
+        <p class="hero-description">We build websites for businesses, mobile apps for customers and teams, and original Android apps and games.</p>
         <div class="actions">
-          <a class="button primary" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
-          <a class="button" href="https://play.google.com/store/apps/dev?id=9113152413869140221">Google Play <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <div class="art"><img src="digidreamdev-logo.png" alt="DigiDreamDev. Dream it. Digitize it. Deliver it." width="1536" height="1024" fetchpriority="high"></div>
-    </section>
-    <section class="section" id="work" aria-labelledby="work-title">
-      <div class="section-head">
-        <h2 id="work-title">Apps &amp; games</h2>
-        <a href="https://play.google.com/store/apps/dev?id=9113152413869140221">Browse the Google Play catalog <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <div class="card-art orbit" aria-hidden="true"><span class="symbol">◎</span></div>
-          <div class="card-content">
-            <p class="category">Astronomy</p>
-            <h3>AstroLens: Space Explorer</h3>
-            <p>Explore the solar system in 3D, compare planets, and test what you learn with quizzes.</p>
-            <a href="https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d" aria-label="AstroLens on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <div class="card-art puzzle" aria-hidden="true"><span class="symbol">▦</span></div>
-          <div class="card-content">
-            <p class="category">Puzzle game</p>
-            <h3>LunoGrid: Logic Puzzles</h3>
-            <p>Solve grid-based puzzles by working out where each piece belongs.</p>
-            <a href="https://play.google.com/store/apps/details?id=com.abdel.tangogame" aria-label="LunoGrid on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="card">
-          <div class="card-art receipt" aria-hidden="true"><span class="symbol">≡</span></div>
-          <div class="card-content">
-            <p class="category">Expense tracking</p>
-            <h3>ScanSpend</h3>
-            <p>Turn receipts into spending records so you can see where your money goes.</p>
-            <a href="https://play.google.com/store/apps/details?id=com.abdel.receipt2budget" aria-label="ScanSpend on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+      <div class="hero-visual" aria-hidden="true">
+        <img src="studio-hero.jpg" width="1448" height="1086" alt="" fetchpriority="high">
       </div>
     </section>
-    <section class="section split" aria-label="About and support">
-      <div id="studio">
-        <h2>The studio</h2>
-        <p>DigiDreamDev is an independent mobile development studio based in Morocco. Our work spans educational apps, puzzle games, and everyday tools for Android.</p>
-      </div>
-      <div id="support">
-        <h2>App support</h2>
-        <p>Need help with one of our apps? Email us with the app name and a short description of the issue.</p>
-        <div class="support-links">
-          <a href="mailto:support@digidreamdev.com">Email support</a>
-          <a href="https://docs.google.com/document/d/1nTmFl2PesAIGGxsZ_JVyWJjb5KowM0ENh-u0aPA0NKk/view">AstroLens privacy policy <span aria-hidden="true">↗</span></a>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Services</p>
+            <h2 id="services-title">What we build</h2>
+          </div>
+          <p>From a business website to a mobile tool your team uses every day, we design around the people who will use it.</p>
         </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-icon browser-icon" aria-hidden="true"><i></i></span>
+            <h3>Website development</h3>
+            <p>Responsive websites that explain what you offer and help visitors find information, request a quote, or get in touch.</p>
+            <ul class="tags" aria-label="Website examples">
+              <li>Business websites</li><li>Landing pages</li><li>Product sites</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span class="service-icon phone-icon" aria-hidden="true"><i></i></span>
+            <h3>Business mobile apps</h3>
+            <p>Custom mobile apps for the tasks your customers and team handle away from a desk, from service requests to day-to-day operations.</p>
+            <ul class="tags" aria-label="Business app examples">
+              <li>Customer apps</li><li>Internal tools</li><li>Mobile workflows</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span class="service-icon tiles-icon" aria-hidden="true"><i></i></span>
+            <h3>Original apps &amp; games</h3>
+            <p>Our own Android releases explore different kinds of play and utility, from a 3D solar system to logic puzzles and receipt scanning.</p>
+            <ul class="tags" aria-label="Original product categories">
+              <li>Education</li><li>Puzzle games</li><li>Utilities</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Android portfolio</p>
+            <h2 id="work-title">Made by DigiDreamDev</h2>
+          </div>
+          <a class="text-link" href="https://play.google.com/store/apps/dev?id=9113152413869140221">Full Google Play catalog <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="work-grid">
+          <article class="project project-featured">
+            <div class="project-art art-astro" aria-hidden="true"><span class="planet"></span><span class="planet-orbit"></span></div>
+            <div class="project-copy">
+              <p class="project-category">Astronomy &amp; education</p>
+              <h3>AstroLens: Space Explorer</h3>
+              <p>Explore the solar system in 3D, take a guided tour, compare planets side by side, and test your knowledge with quizzes.</p>
+              <a class="text-link" href="https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d" aria-label="View AstroLens on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-art art-luno" aria-hidden="true"><span class="puzzle-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="project-copy">
+              <p class="project-category">Logic puzzle game</p>
+              <h3>LunoGrid: Logic Puzzles</h3>
+              <p>Use clues and deduction to work out what belongs in each square.</p>
+              <a class="text-link" href="https://play.google.com/store/apps/details?id=com.abdel.tangogame" aria-label="View LunoGrid on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-art art-scan" aria-hidden="true"><span class="receipt"><i></i><i></i><i></i></span><span class="scan-line"></span></div>
+            <div class="project-copy">
+              <p class="project-category">Expense tracking</p>
+              <h3>ScanSpend</h3>
+              <p>Turn receipts into spending records you can review to see where your money goes.</p>
+              <a class="text-link" href="https://play.google.com/store/apps/details?id=com.abdel.receipt2budget" aria-label="View ScanSpend on Google Play">View on Google Play <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="studio" aria-labelledby="studio-title">
+      <div class="wrap studio-grid">
+        <div>
+          <p class="eyebrow">The studio</p>
+          <h2 id="studio-title">Built in Morocco</h2>
+          <p>DigiDreamDev is an independent development studio. Alongside our Android releases, we build websites and mobile apps for businesses that need a clearer online presence or a simpler way to get work done.</p>
+          <p>Tell us what your users need to do, where the current experience falls short, and what a successful first release would look like. That gives us a starting point for defining the project together.</p>
+        </div>
+        <div class="studio-logo">
+          <img src="digidreamdev-logo.png" width="1536" height="1024" loading="lazy" alt="DigiDreamDev. Dream it. Digitize it. Deliver it.">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Work with us</p>
+          <h2 id="contact-title">Tell us what you want to build.</h2>
+          <p>Share a short brief, who it’s for, and your target launch date if you have one.</p>
+        </div>
+        <a class="button button-primary" href="mailto:support@digidreamdev.com?subject=DigiDreamDev%20project%20inquiry">Email about a project <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap footer-bar">
-      <p>© 2026 DigiDreamDev · Morocco</p>
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+
+  <footer class="site-footer" id="support">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="#top">Digi<span>Dream</span>Dev</a>
+        <p>© 2026 DigiDreamDev · Morocco</p>
+      </div>
+      <nav aria-label="App support and privacy">
+        <a href="mailto:support@digidreamdev.com?subject=DigiDreamDev%20app%20support">App support</a>
+        <a href="https://docs.google.com/document/d/1nTmFl2PesAIGGxsZ_JVyWJjb5KowM0ENh-u0aPA0NKk/view">AstroLens privacy policy <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
   </footer>
 </body>
