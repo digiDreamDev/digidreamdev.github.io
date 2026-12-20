@@ -10,6 +10,7 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 | `assets/site.js` | Renders the app cards (edit the `apps` array to add an app) |
 | `privacy/<app>.html` | Privacy policies for apps, linked from Play Console |
 | `CNAME` | `digidreamdev.com` (GitHub Pages custom domain). Never delete it. |
+| `app-ads.txt` | AdMob authorized sellers file (must stay at the root) |
 | `404.html` | Page for broken links |
 | `sitemap.xml`, `robots.txt` | For Google. Add every new page to `sitemap.xml`. |
 | `CONTEXT.md` | Running status, decisions and lessons. Read first, update last. |
@@ -19,7 +20,7 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 - Public repo: no secrets, keys, personal emails or big media. Contact address on the site is `support@digidreamdev.com`.
 - Content-Security-Policy is set in each page's `<meta>`. Scripts only from `/assets/`, fonts only from Google Fonts. Keep inline `<script>` out.
 - Never change the Pages custom domain on the live site (breaks HTTPS until a new certificate is issued).
-- `app-ads.txt` stays on aelharraj.github.io for now (Abdel, 2026-12-19). Do not add it here without his yes.
+- `app-ads.txt` (AdMob) lives here at the root and also on aelharraj.github.io. Keep both identical. Never delete it: every app's Play website points here.
 - Every external link gets `rel="noopener noreferrer"`.
 
 ## Preview locally
