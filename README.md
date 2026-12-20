@@ -13,6 +13,7 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 | `404.html` | Page for broken links |
 | `sitemap.xml`, `robots.txt` | For Google. Add every new page to `sitemap.xml`. |
 | `CONTEXT.md` | Running status, decisions and lessons. Read first, update last. |
+| `PLAY-STORE-INFO.md` | Company details to reuse in Play Console and app About screens |
 
 ## Rules
 - Public repo: no secrets, keys, personal emails or big media. Contact address on the site is `support@digidreamdev.com`.
