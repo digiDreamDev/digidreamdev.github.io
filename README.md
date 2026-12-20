@@ -13,8 +13,6 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 | `app-ads.txt` | AdMob authorized sellers file (must stay at the root) |
 | `404.html` | Page for broken links |
 | `sitemap.xml`, `robots.txt` | For Google. Add every new page to `sitemap.xml`. |
-| `CONTEXT.md` | Running status, decisions and lessons. Read first, update last. |
-| `PLAY-STORE-INFO.md` | Company details to reuse in Play Console and app About screens |
 
 ## Rules
 - Public repo: no secrets, keys, personal emails or big media. Contact address on the site is `support@digidreamdev.com`.
@@ -28,3 +26,6 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 ```
 python -m http.server 8000
 ```
+
+## Private notes
+Status, decisions, accounts, DNS and how-to skills are in the PRIVATE ops repo, not here. Everything in this repo is published on https://digidreamdev.com, so never add notes, account names, IDs or links to private tools to it.

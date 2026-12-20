@@ -1,7 +1,7 @@
 # CLAUDE.md
 
-At the start of every session: `git pull`, then read `CONTEXT.md` and `README.md`.
-Before ending a session: write what changed, decisions (with Abdel's words and date) and a short context summary back into `CONTEXT.md`, then commit and push.
-Abdel switches between two Claude accounts when a limit runs out (never in parallel), so `CONTEXT.md` is the hand-off: keep it current.
-Pushing to `main` goes live at once on https://digidreamdev.com: get Abdel's yes for new public pages or content changes.
-Commit with the GitHub no-reply email (`aelharraj@users.noreply.github.com`), never a personal address.
+This repo is PUBLIC and every file in it is served on https://digidreamdev.com.
+At the start of every session: `git pull` here, then read the private ops repo `digiDreamDev/digidreamdev-ops` (CONTEXT.md + skills/). Write status, decisions and lessons there, never here.
+Pushing to `main` goes live at once: get Abdel's yes for new public pages or content changes.
+Before each push, check the diff for account names, emails, IDs, verification codes, private links or secrets: none may land here.
+Commit with the GitHub no-reply email (102731435+aelharraj@users.noreply.github.com).
