@@ -1,3 +1,7 @@
+# DigiDreamDev welcomes search engines and AI assistants.
+# Search: Googlebot, Bingbot (also feeds ChatGPT search and Copilot).
+# AI search and answers: OAI-SearchBot (ChatGPT search), Claude-SearchBot, Claude-User, ChatGPT-User, PerplexityBot.
+# AI training: GPTBot, ClaudeBot, Google-Extended are allowed too (Abdel, 2026-12-20: make the site reachable from AI platforms).
 User-agent: *
 Allow: /
 

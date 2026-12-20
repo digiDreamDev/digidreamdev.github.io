@@ -19,6 +19,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/","logo":"https://digidreamdev.com/digidreamdev-logo.png","email":"support@digidreamdev.com","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@digidreamdev.com"},"sameAs":["https://play.google.com/store/apps/dev?id=9113152413869140221","https://www.youtube.com/channel/UClbBuCt9K_Aao-co6GDkFWw"]}
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"AstroLens: Space Explorer","operatingSystem":"Android","applicationCategory":"EducationalApplication","description":"Explore the solar system in interactive 3D. Take a guided tour of the planets. See NASA’s picture of the day and browse a NASA image gallery. 3D Lab for close-up looks at each planet.","url":"https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}},{"@type":"MobileApplication","name":"LunoGrid: Logic Puzzles","operatingSystem":"Android","applicationCategory":"GameApplication","description":"Grid-based logic puzzles that train your brain. Fill the grid by following the clues. Play at your own pace, one puzzle at a time.","url":"https://play.google.com/store/apps/details?id=com.abdel.tangogame","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.tangogame","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}},{"@type":"MobileApplication","name":"ScanSpend: Receipt budget scanner","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","description":"Scan receipts with on-device text recognition (OCR). Set budgets and track where your money goes. Reminders, exports and backups. Works offline, so your receipts stay on your phone.","url":"https://play.google.com/store/apps/details?id=com.abdel.receipt2budget","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.receipt2budget","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -147,7 +150,32 @@ nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px}
  <div class="wrap">
   <h2>Out now on Google Play</h2>
   <p class="lead">Three apps, three very different moods. Each one is free to download.</p>
-  <div class="apps" id="appList"></div>
+  <div class="apps" id="appList">
+ <article class="app" style="--c:#7fd1ff">
+  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#1b1340" stroke="#1b1340" stroke-width="3"/><ellipse cx="36" cy="38" rx="25" ry="8" fill="none" stroke="#ffd23f" stroke-width="3"/><circle cx="36" cy="38" r="15" fill="#ff8a4c"/><path d="M11 38a25 8 0 0 0 50 0" fill="none" stroke="#ffd23f" stroke-width="3"/><circle cx="56" cy="16" r="3" fill="#fff"/><circle cx="16" cy="18" r="2" fill="#fff"/></svg><div><h3>AstroLens</h3><div class="tag">Space Explorer</div></div></div>
+  <div class="body">
+   <div style="color:var(--soft);font-weight:800;font-size:14px">Education · ages 13+</div>
+   <ul><li>Explore the solar system in interactive 3D</li><li>Take a guided tour of the planets</li><li>See NASA’s picture of the day and browse a NASA image gallery</li><li>3D Lab for close-up looks at each planet</li></ul>
+   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+  </div>
+ </article>
+ <article class="app" style="--c:#ff8f8f">
+  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#fff" stroke="#1b1340" stroke-width="3"/><g stroke="#1b1340" stroke-width="2.5"><path d="M14 29h44M14 43h44M29 14v44M43 14v44"/></g><circle cx="21.5" cy="21.5" r="5" fill="#ffd23f"/><path d="M36 16.5a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2f5bff"/><circle cx="50.5" cy="36" r="5" fill="#ffd23f"/><path d="M21.5 31a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2f5bff"/><circle cx="36" cy="50.5" r="5" fill="#ffd23f"/></svg><div><h3>LunoGrid</h3><div class="tag">Logic Puzzles</div></div></div>
+  <div class="body">
+   <div style="color:var(--soft);font-weight:800;font-size:14px">Puzzle game</div>
+   <ul><li>Grid-based logic puzzles that train your brain</li><li>Fill the grid by following the clues</li><li>Play at your own pace, one puzzle at a time</li></ul>
+   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.tangogame"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+  </div>
+ </article>
+ <article class="app" style="--c:#5fe3a8">
+  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#19c37d" stroke="#1b1340" stroke-width="3"/><path d="M22 14h28v40l-4.7-4-4.7 4-4.6-4-4.7 4-4.6-4-4.7 4z" fill="#fff" stroke="#1b1340" stroke-width="2.5" stroke-linejoin="round"/><g fill="#1b1340"><rect x="27" y="22" width="18" height="3" rx="1.5"/><rect x="27" y="29" width="14" height="3" rx="1.5" opacity=".4"/><rect x="27" y="36" width="16" height="3" rx="1.5" opacity=".4"/></g></svg><div><h3>ScanSpend</h3><div class="tag">Receipt budget scanner</div></div></div>
+  <div class="body">
+   <div style="color:var(--soft);font-weight:800;font-size:14px">Tools · works offline</div>
+   <ul><li>Scan receipts with on-device text recognition (OCR)</li><li>Set budgets and track where your money goes</li><li>Reminders, exports and backups</li><li>Works offline, so your receipts stay on your phone</li></ul>
+   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.receipt2budget"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+  </div>
+ </article>
+  </div>
  </div>
 </section>
 
@@ -230,7 +258,7 @@ footer a{color:var(--bg)}
  </div>
 </footer>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=2"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d3600df3b50e47ce955a4cf32cab3752"}'></script>
 </body>
 </html>
