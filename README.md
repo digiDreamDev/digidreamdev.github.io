@@ -22,6 +22,7 @@ Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pa
 - Never change the Pages custom domain on the live site (breaks HTTPS until a new certificate is issued).
 - `app-ads.txt` (AdMob) lives here at the root and also on aelharraj.github.io. Keep both identical. Never delete it: every app's Play website points here.
 - Every external link gets `rel="noopener noreferrer"`.
+- Every page carries the Cloudflare Web Analytics beacon (copy the last `<script>` before `</body>` from `index.html`) and its CSP must allow static.cloudflareinsights.com (script) and cloudflareinsights.com (connect).
 
 ## Preview locally
 ```
