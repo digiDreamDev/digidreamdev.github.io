@@ -1,13 +1,14 @@
 # digidreamdev.com
 
 Public website of **DigiDreamDev**, Abdel's independent Android studio (AstroLens, LunoGrid, ScanSpend, Bunbreak games, more coming).
-Plain static HTML, CSS and one small JS file. No build step. Served by GitHub Pages at https://digidreamdev.com.
+Plain static HTML, one stylesheet and one small JS file. No build step. Served by GitHub Pages at https://digidreamdev.com.
 
 ## Layout
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: hero, app cards with Play Store links, "In the workshop", follow/contact |
-| `assets/site.js` | Renders the app cards (edit the `apps` array to add an app) |
+| `index.html` | Home page: hero, app cards with Play Store links, web games, "In the workshop", studio, support |
+| `assets/site.css` | Styles for the home page (no inline styles, so the CSP needs no 'unsafe-inline') |
+| `assets/site.js` | Sets the footer year only. Page text stays in the HTML |
 | `privacy/<app>.html` | Privacy policies for apps, linked from Play Console |
 | `CNAME` | `digidreamdev.com` (GitHub Pages custom domain). Never delete it. |
 | `app-ads.txt` | AdMob authorized sellers file (must stay at the root) |

@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DigiDreamDev | Android apps and games from Morocco</title>
-<meta name="claude:search" content="A bold, playful showcase website for the indie Android studio DigiDreamDev. It presents the studio's apps on Google Play (AstroLens: Space Explorer, LunoGrid: Logic Puzzles and ScanSpend) with Play Store buttons, plus a coming-soon section for new apps and games. Sunny yellow and electric blue poster style with illustrated phones; like an app studio landing page or developer portfolio.">
+<meta name="claude:search" content="The website of DigiDreamDev, an independent Android app and game studio. It presents the studio's apps on Google Play (AstroLens: Space Explorer, LunoGrid: Logic Puzzles, ScanSpend), seven free puzzle games to play in the browser, what is in development, and support and privacy links. Dark navy and electric blue design with a pixel D logo; like an app studio or developer portfolio site.">
 <meta name="description" content="DigiDreamDev is an independent Android studio in Morocco. Get AstroLens: Space Explorer, LunoGrid: Logic Puzzles and ScanSpend on Google Play, and see what's coming next.">
-<meta name="theme-color" content="#ffd23f">
+<meta name="theme-color" content="#070B22">
 <meta property="og:type" content="website">
 <meta property="og:title" content="DigiDreamDev — Android apps &amp; games">
 <meta property="og:description" content="AstroLens, LunoGrid and ScanSpend on Google Play, plus new apps and games on the way.">
@@ -36,242 +36,199 @@
 {"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"AstroLens: Space Explorer","operatingSystem":"Android","applicationCategory":"EducationalApplication","description":"Explore the solar system in interactive 3D. Take a guided tour of the planets. See NASA’s picture of the day and browse a NASA image gallery. 3D Lab for close-up looks at each planet.","url":"https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}},{"@type":"MobileApplication","name":"LunoGrid: Logic Puzzles","operatingSystem":"Android","applicationCategory":"GameApplication","description":"Grid-based logic puzzles that train your brain. Fill the grid by following the clues. Play at your own pace, one puzzle at a time.","url":"https://play.google.com/store/apps/details?id=com.abdel.tangogame","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.tangogame","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}},{"@type":"MobileApplication","name":"ScanSpend: Receipt budget scanner","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","description":"Scan receipts with on-device text recognition (OCR). Set budgets and track where your money goes. Reminders, exports and backups. Works offline, so your receipts stay on your phone.","url":"https://play.google.com/store/apps/details?id=com.abdel.receipt2budget","installUrl":"https://play.google.com/store/apps/details?id=com.abdel.receipt2budget","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiDreamDev","url":"https://digidreamdev.com/"}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fffdf5,#140f2e);--ink:light-dark(#1b1340,#fff8e1);--sun:light-dark(#ffd23f,#2a1f66);--sunInk:light-dark(#1b1340,#fff8e1);--blue:#2f5bff;--coral:#ff5a5f;--mint:#19c37d;--card:light-dark(#ffffff,#1e1748);--line:light-dark(#1b1340,#fff8e1);--soft:light-dark(#4b4370,#c9c2ec)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;line-height:1.05;margin:0}
-a{color:inherit}img,svg{max-width:100%}
-.band{padding-block:clamp(36px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border-radius:999px;border:3px solid var(--line);background:var(--ink);color:var(--bg);font:700 17px Fredoka,system-ui,sans-serif;text-decoration:none;box-shadow:4px 4px 0 var(--blue);transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--blue)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-.btn.alt{background:var(--card);color:var(--ink)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=1">
 </head>
 <body>
 
-<style>
-nav{position:sticky;top:0;z-index:9;background:var(--sun);border-bottom:3px solid var(--line);padding:10px max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;font:700 22px Fredoka,sans-serif;text-decoration:none;color:var(--sunInk);margin-right:auto}
-nav .links{display:flex;gap:18px;flex-wrap:wrap}
-nav .links a{color:var(--sunInk);text-decoration:none;font-weight:800;padding:8px 2px}
-nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px}
-@media(max-width:560px){nav .links{width:100%;justify-content:space-between}}
-</style>
-<nav>
- <div class="wrap">
-  <a class="logo" href="#top" aria-label="DigiDreamDev home">
-   <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="#2f5bff" stroke="currentColor" stroke-width="3"/><path d="M12 12h7a8 8 0 0 1 0 16h-7z" fill="#ffd23f" stroke="#1b1340" stroke-width="2.5"/><circle cx="28" cy="12" r="3.5" fill="#ff5a5f"/></svg>
-   DigiDreamDev
-  </a>
-  <div class="links"><a href="#apps">Apps</a><a href="/games/">Play games</a><a href="#soon">Coming soon</a><a href="#follow">Follow</a></div>
- </div>
-</nav>
+<header id="top" class="dark hero">
+ <nav class="nav" aria-label="Main">
+  <div class="wrap">
+   <a class="brand" href="#top" aria-label="DigiDreamDev home">
+    <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path fill="#3D6BFF" fill-rule="evenodd" d="M17 5h5a15 15 0 0 1 0 30h-5zM22 12a8 8 0 0 1 0 16z"/><g fill="#3D6BFF"><rect x="10" y="10" width="5" height="5"/><rect x="5" y="16" width="4" height="4" opacity=".75"/><rect x="11" y="19" width="3" height="3" opacity=".55"/><rect x="2" y="23" width="3" height="3" opacity=".4"/></g></svg>
+    DigiDreamDev
+   </a>
+   <div class="links"><a href="#apps">Apps</a><a href="#games">Games</a><a href="#studio">Studio</a><a href="#support">Support</a></div>
+   <a class="btn btn-light" rel="noopener noreferrer" href="https://play.google.com/store/apps/dev?id=9113152413869140221"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>All apps on Google Play</a>
+  </div>
+ </nav>
 
-<style>
-#top{background:var(--sun);color:var(--sunInk);border-bottom:3px solid var(--line);position:relative;overflow:hidden}
-#top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
-#top h1{font-size:clamp(40px,6vw,64px)}
-#top p{font-size:clamp(17px,1.6vw,20px);max-width:34em;margin:18px 0 26px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero-art{width:100%;height:auto;display:block}
-.float{animation:bob 5s ease-in-out infinite}.f2{animation-delay:-1.6s}.f3{animation-delay:-3.2s}
-@keyframes bob{50%{transform:translateY(-10px)}}
-@media(max-width:820px){#top .wrap{grid-template-columns:1fr}.hero-art{max-width:520px;margin:0 auto}}
-</style>
-<header id="top" class="band">
- <div class="wrap">
-  <div>
-   <h1>Small apps with big ideas.</h1>
-   <p>DigiDreamDev is an independent Android studio making apps and games you'll actually open again: explore space in 3D, train your brain with logic grids, and keep your spending in check. More is on the way.</p>
-   <div class="cta">
-    <a class="btn" href="#apps">See the apps</a>
-    <a rel="noopener noreferrer" class="btn alt" href="https://play.google.com/store/apps/dev?id=9113152413869140221">All apps on Google Play</a>
+ <div class="sec">
+  <div class="wrap hero-in">
+   <div class="copy">
+    <div class="eb kicker"><i></i>Independent Android studio · Morocco</div>
+    <h1>Dream it. Digitize it. <span>Deliver it.</span></h1>
+    <p class="lead">We build calm, useful apps and games for Android and the web. Explore the solar system in 3D, train your brain with logic puzzles, and keep your spending in check.</p>
+    <div class="ctas">
+     <a class="btn btn-primary" href="#apps">Explore our apps</a>
+     <a class="btn btn-ghost" href="#games">Play in your browser</a>
+    </div>
+    <dl class="facts">
+     <div><dt>3</dt><dd>apps on Google Play</dd></div>
+     <div><dt>7</dt><dd>games in your browser</dd></div>
+     <div><dt>Free</dt><dd>to download and play</dd></div>
+    </dl>
+   </div>
+
+   <div class="art" aria-hidden="true">
+    <svg class="pix" width="170" height="170" viewBox="0 0 170 170"><g fill="#3D6BFF"><rect x="120" y="10" width="22" height="22" opacity=".9"/><rect x="146" y="36" width="16" height="16" opacity=".6"/><rect x="96" y="40" width="14" height="14" opacity=".45"/><rect x="128" y="64" width="10" height="10" opacity=".35"/><rect x="70" y="18" width="8" height="8" opacity=".3"/><rect x="104" y="80" width="6" height="6" opacity=".25"/></g></svg>
+    <div class="phone">
+     <svg width="226" height="476" viewBox="0 0 226 476"><rect width="226" height="476" fill="#0A1030"/><g fill="#DCE4FF"><circle cx="30" cy="96" r="1.5"/><circle cx="190" cy="120" r="1.2"/><circle cx="160" cy="80" r="1"/><circle cx="44" cy="280" r="1.3"/><circle cx="200" cy="270" r="1.5"/><circle cx="90" cy="110" r="1"/></g><text x="20" y="44" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="16" fill="#FFFFFF">AstroLens</text><text x="20" y="62" font-family="Inter, sans-serif" font-size="11" fill="#8FB0FF">Solar system in 3D</text><ellipse cx="113" cy="190" rx="94" ry="26" fill="none" stroke="#5B83FF" stroke-width="2" opacity=".7"/><circle cx="113" cy="190" r="58" fill="#FF8A4C"/><path d="M76 146a58 58 0 0 0 80 86a64 64 0 0 1-80-86z" fill="#070B22" opacity=".28"/><path d="M19 190a94 26 0 0 0 188 0" fill="none" stroke="#5B83FF" stroke-width="2"/><circle cx="188" cy="146" r="9" fill="#7FD1FF"/><rect x="16" y="318" width="194" height="72" rx="14" fill="#121838" stroke="#2A3370"/><text x="30" y="347" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#FFFFFF">Guided tour</text><text x="30" y="368" font-family="Inter, sans-serif" font-size="11" fill="#9AA5D1">Visit every planet</text><rect x="16" y="404" width="194" height="44" rx="12" fill="#3D6BFF"/><text x="113" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="13" fill="#FFFFFF">Open the 3D Lab</text></svg>
+    </div>
+    <div class="float fa">
+     <svg width="136" height="80" viewBox="0 0 136 80"><g fill="#EEF1F8"><rect x="0" y="0" width="32" height="18" rx="5"/><rect x="34" y="0" width="32" height="18" rx="5"/><rect x="68" y="0" width="32" height="18" rx="5"/><rect x="102" y="0" width="32" height="18" rx="5"/><rect x="0" y="20" width="32" height="18" rx="5"/><rect x="34" y="20" width="32" height="18" rx="5"/><rect x="68" y="20" width="32" height="18" rx="5"/><rect x="102" y="20" width="32" height="18" rx="5"/><rect x="0" y="40" width="32" height="18" rx="5"/><rect x="34" y="40" width="32" height="18" rx="5"/><rect x="68" y="40" width="32" height="18" rx="5"/><rect x="102" y="40" width="32" height="18" rx="5"/><rect x="0" y="60" width="32" height="18" rx="5"/><rect x="34" y="60" width="32" height="18" rx="5"/><rect x="68" y="60" width="32" height="18" rx="5"/><rect x="102" y="60" width="32" height="18" rx="5"/></g><g fill="#FFC22E"><circle cx="16" cy="9" r="5"/><circle cx="84" cy="29" r="5"/><circle cx="50" cy="49" r="5"/><circle cx="118" cy="69" r="5"/></g><g fill="#2F5BFF"><circle cx="118" cy="9" r="5"/><circle cx="16" cy="49" r="5"/><circle cx="84" cy="69" r="5"/><circle cx="50" cy="9" r="5"/></g></svg>
+     <b>LunoGrid</b><small>Logic puzzles</small>
+    </div>
+    <div class="float fb">
+     <b>7 puzzle games</b><small>Play in your browser</small>
+     <div class="sw"><i class="c-plank"></i><i class="c-sluice"></i><i class="c-night"></i><i class="c-num"></i><i class="c-rail"></i><i class="c-loop"></i><i class="c-toot"></i></div>
+    </div>
    </div>
   </div>
-  <svg class="hero-art" viewBox="0 0 560 440" role="img" aria-label="Three phones showing AstroLens, LunoGrid and ScanSpend, with a coming-soon card">
-   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1340"/><stop offset="1" stop-color="#2f2a8f"/></linearGradient>
-    <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff5a5f"/></linearGradient>
-    <clipPath id="c1"><rect x="14" y="30" width="132" height="246" rx="14"/></clipPath>
-   </defs>
-   <ellipse cx="290" cy="410" rx="240" ry="18" fill="#1b1340" opacity=".18"/>
-   <!-- ScanSpend phone (back right) -->
-   <g class="float f3"><g transform="translate(372 64) rotate(9)">
-    <rect width="160" height="300" rx="26" fill="#1b1340"/>
-    <rect x="12" y="26" width="136" height="252" rx="14" fill="#e9fff4"/>
-    <rect x="30" y="48" width="100" height="148" rx="6" fill="#fff" stroke="#1b1340" stroke-width="3"/>
-    <path d="M30 196l12 10 12-10 12 10 12-10 12 10 12-10 12 10 14-10" fill="none" stroke="#1b1340" stroke-width="3"/>
-    <g fill="#1b1340"><rect x="42" y="64" width="50" height="7" rx="3"/><rect x="42" y="84" width="76" height="5" rx="2" opacity=".35"/><rect x="42" y="98" width="62" height="5" rx="2" opacity=".35"/><rect x="42" y="112" width="70" height="5" rx="2" opacity=".35"/><rect x="42" y="140" width="34" height="8" rx="3"/><rect x="88" y="140" width="30" height="8" rx="3" fill="#19c37d"/></g>
-    <rect x="24" y="222" width="112" height="14" rx="7" fill="#cdeedd"/><rect x="24" y="222" width="70" height="14" rx="7" fill="#19c37d"/>
-    <text x="80" y="262" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="17" fill="#1b1340">ScanSpend</text>
-   </g></g>
-   <!-- LunoGrid phone (back left) -->
-   <g class="float f2"><g transform="translate(24 78) rotate(-10)">
-    <rect width="160" height="300" rx="26" fill="#1b1340"/>
-    <rect x="12" y="26" width="136" height="252" rx="14" fill="#fff1f1"/>
-    <g transform="translate(26 54)" id="grid"></g>
-    <text x="80" y="262" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="17" fill="#1b1340">LunoGrid</text>
-   </g></g>
-   <!-- AstroLens phone (front centre) -->
-   <g class="float"><g transform="translate(196 28)">
-    <rect width="168" height="320" rx="28" fill="#1b1340" stroke="#fff8e1" stroke-width="3"/>
-    <g transform="translate(4 -2)"><rect x="10" y="30" width="140" height="262" rx="14" fill="url(#sky)"/></g>
-    <g fill="#fff8e1"><circle cx="40" cy="60" r="2"/><circle cx="128" cy="78" r="1.6"/><circle cx="58" cy="230" r="1.8"/><circle cx="140" cy="250" r="2"/><circle cx="100" cy="52" r="1.3"/><circle cx="36" cy="160" r="1.4"/></g>
-    <ellipse cx="86" cy="150" rx="68" ry="20" fill="none" stroke="#ffd23f" stroke-width="3" opacity=".8"/>
-    <circle cx="86" cy="150" r="40" fill="url(#pl)"/>
-    <path d="M58 122a40 40 0 0 0 52 62a44 44 0 0 1-52-62z" fill="#1b1340" opacity=".22"/>
-    <path d="M18 150a68 20 0 0 0 136 0" fill="none" stroke="#ffd23f" stroke-width="3"/>
-    <circle cx="146" cy="118" r="9" fill="#7fd1ff"/><circle cx="143" cy="115" r="3" fill="#fff" opacity=".6"/>
-    <text x="86" y="276" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="18" fill="#fff8e1">AstroLens</text>
-   </g></g>
-   <!-- coming soon sticker -->
-   <g transform="translate(410 336) rotate(-8)">
-    <rect x="-70" y="-30" width="140" height="62" rx="16" fill="#ff5a5f" stroke="#1b1340" stroke-width="3"/>
-    <text x="0" y="-4" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="20" fill="#fff">2 + x = ?</text>
-    <text x="0" y="20" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#fff">coming soon</text>
-   </g>
-  </svg>
  </div>
 </header>
 
-<style>
-#apps h2,#soon h2,#follow h2{font-size:clamp(34px,4.6vw,52px)}
-.lead{color:var(--soft);font-size:18px;max-width:40em;margin:12px 0 34px}
-.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.app{display:flex;flex-direction:column;background:var(--card);border:3px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 var(--c)}
-.app .top{background:var(--c);padding:22px;display:flex;align-items:center;gap:16px;border-bottom:3px solid var(--line);color:#1b1340}
-.app .top svg{flex:none;width:72px;height:72px}
-.app h3{font-size:26px}
-.app .tag{font-weight:800;font-size:14px;margin-top:4px}
-.app .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
-.app ul{margin:12px 0 22px;padding:0;list-style:none}
-.app li{padding:6px 0 6px 28px;position:relative}
-.app li::before{content:"";position:absolute;left:4px;top:13px;width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--line)}
-.app .btn{margin-top:auto;align-self:flex-start;box-shadow:4px 4px 0 var(--c)}
-.play{width:22px;height:22px;flex:none}
-@media(max-width:960px){.apps{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="apps" class="band">
- <div class="wrap">
-  <h2>Out now on Google Play</h2>
-  <p class="lead">Three apps, three very different moods. Each one is free to download.</p>
-  <div class="apps" id="appList">
- <article class="app" style="--c:#7fd1ff">
-  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#1b1340" stroke="#1b1340" stroke-width="3"/><ellipse cx="36" cy="38" rx="25" ry="8" fill="none" stroke="#ffd23f" stroke-width="3"/><circle cx="36" cy="38" r="15" fill="#ff8a4c"/><path d="M11 38a25 8 0 0 0 50 0" fill="none" stroke="#ffd23f" stroke-width="3"/><circle cx="56" cy="16" r="3" fill="#fff"/><circle cx="16" cy="18" r="2" fill="#fff"/></svg><div><h3>AstroLens</h3><div class="tag">Space Explorer</div></div></div>
-  <div class="body">
-   <div style="color:var(--soft);font-weight:800;font-size:14px">Education · ages 13+</div>
-   <ul><li>Explore the solar system in interactive 3D</li><li>Take a guided tour of the planets</li><li>See NASA’s picture of the day and browse a NASA image gallery</li><li>3D Lab for close-up looks at each planet</li></ul>
-   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+<main>
+<section id="apps" class="sec">
+ <div class="wrap stack">
+  <div class="head">
+   <div class="eb">Apps</div>
+   <h2 class="h2">Out now on Google Play</h2>
+   <p class="lead">Three apps, three very different moods. Each one is free to download.</p>
   </div>
- </article>
- <article class="app" style="--c:#ff8f8f">
-  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#fff" stroke="#1b1340" stroke-width="3"/><g stroke="#1b1340" stroke-width="2.5"><path d="M14 29h44M14 43h44M29 14v44M43 14v44"/></g><circle cx="21.5" cy="21.5" r="5" fill="#ffd23f"/><path d="M36 16.5a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2f5bff"/><circle cx="50.5" cy="36" r="5" fill="#ffd23f"/><path d="M21.5 31a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2f5bff"/><circle cx="36" cy="50.5" r="5" fill="#ffd23f"/></svg><div><h3>LunoGrid</h3><div class="tag">Logic Puzzles</div></div></div>
-  <div class="body">
-   <div style="color:var(--soft);font-weight:800;font-size:14px">Puzzle game</div>
-   <ul><li>Grid-based logic puzzles that train your brain</li><li>Fill the grid by following the clues</li><li>Play at your own pace, one puzzle at a time</li></ul>
-   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.tangogame"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
-  </div>
- </article>
- <article class="app" style="--c:#5fe3a8">
-  <div class="top"><svg viewBox="0 0 72 72"><rect x="3" y="3" width="66" height="66" rx="18" fill="#19c37d" stroke="#1b1340" stroke-width="3"/><path d="M22 14h28v40l-4.7-4-4.7 4-4.6-4-4.7 4-4.6-4-4.7 4z" fill="#fff" stroke="#1b1340" stroke-width="2.5" stroke-linejoin="round"/><g fill="#1b1340"><rect x="27" y="22" width="18" height="3" rx="1.5"/><rect x="27" y="29" width="14" height="3" rx="1.5" opacity=".4"/><rect x="27" y="36" width="16" height="3" rx="1.5" opacity=".4"/></g></svg><div><h3>ScanSpend</h3><div class="tag">Receipt budget scanner</div></div></div>
-  <div class="body">
-   <div style="color:var(--soft);font-weight:800;font-size:14px">Tools · works offline</div>
-   <ul><li>Scan receipts with on-device text recognition (OCR)</li><li>Set budgets and track where your money goes</li><li>Reminders, exports and backups</li><li>Works offline, so your receipts stay on your phone</li></ul>
-   <a class="btn" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.receipt2budget"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor"/></svg>Get it on Google Play</a>
-  </div>
- </article>
-  </div>
- </div>
-</section>
-
-<style>
-#soon{background:var(--blue);color:#fff;border-block:3px solid var(--line)}
-#soon .lead{color:#e3e9ff}
-.soon{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
-.big{background:#ffd23f;color:#1b1340;border:3px solid #1b1340;border-radius:28px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;box-shadow:8px 8px 0 #1b1340}
-.big h3{font-size:clamp(28px,3vw,38px)}
-.big .pill{display:inline-block;background:#ff5a5f;color:#fff;border:2px solid #1b1340;border-radius:999px;padding:3px 14px;font-weight:800;font-size:14px;margin-bottom:10px}
-.big p{margin:10px 0 0}
-.big svg{width:clamp(110px,14vw,170px);height:auto}
-.steps{display:flex;flex-direction:column;gap:12px}
-.step{background:#1b1340;border:3px solid #fff;border-radius:22px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
-.step b{font-family:Fredoka,sans-serif;font-size:20px;display:block}
-.step span{color:#d8d4f3}
-.dot{flex:none;width:22px;height:22px;border-radius:50%;border:3px solid #fff;margin-top:4px}
-@media(max-width:860px){.soon{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.big{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="soon" class="band">
- <div class="wrap">
-  <h2>In the workshop</h2>
-  <p class="lead">New apps and games are always being built. Here's what's next.</p>
-  <div class="soon">
-   <article class="big">
-    <svg viewBox="0 0 160 160" aria-hidden="true">
-     <rect x="8" y="8" width="144" height="144" rx="38" fill="#ff5a5f" stroke="#1b1340" stroke-width="5"/>
-     <text x="80" y="76" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="44" fill="#fff">x²</text>
-     <text x="80" y="124" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="34" fill="#ffd23f">+ ÷ =</text>
-    </svg>
-    <div>
-     <span class="pill">Coming soon</span>
-     <h3>Math Easy</h3>
-     <p>An AI-powered helper that walks students of every level through math problems and exercises, in a way that's actually fun. The first version is text-based; snapping a photo of your homework is planned for later.</p>
-     <p style="font-size:14px;opacity:.75">Working name, may change before launch.</p>
+  <div class="grid">
+   <article class="card">
+    <div class="app-top">
+     <svg width="64" height="64" viewBox="0 0 72 72" aria-hidden="true"><rect x="3" y="3" width="66" height="66" rx="18" fill="#0B1033"/><ellipse cx="36" cy="38" rx="25" ry="8" fill="none" stroke="#FFD23F" stroke-width="3"/><circle cx="36" cy="38" r="15" fill="#FF8A4C"/><path d="M11 38a25 8 0 0 0 50 0" fill="none" stroke="#FFD23F" stroke-width="3"/><circle cx="56" cy="16" r="3" fill="#FFFFFF"/><circle cx="16" cy="18" r="2" fill="#FFFFFF"/></svg>
+     <div><h3>AstroLens</h3><div class="sub">Space Explorer</div></div>
+    </div>
+    <div class="chips"><span class="chip">Education</span><span class="chip">Ages 13+</span></div>
+    <ul class="ck"><li>Explore the solar system in interactive 3D</li><li>Take a guided tour of the planets</li><li>NASA’s picture of the day and image gallery</li><li>3D Lab for close-up looks at each planet</li></ul>
+    <div class="foot">
+     <a class="btn btn-dark" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.solarexporter3d"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+     <a href="privacy/astrolens.html">Privacy policy</a>
     </div>
    </article>
-   <div class="steps">
-    <div class="step"><i class="dot" style="background:#19c37d"></i><div><b>Released</b><span>AstroLens, LunoGrid and ScanSpend are live on Google Play.</span></div></div>
-    <div class="step"><i class="dot" style="background:#ffd23f"></i><div><b>Building</b><span>Math Easy, the AI math helper for students.</span></div></div>
-    <div class="step"><i class="dot" style="background:#ff5a5f"></i><div><b>Next up</b><span>More apps and games. Follow along to hear first.</span></div></div>
+   <article class="card">
+    <div class="app-top">
+     <svg width="64" height="64" viewBox="0 0 72 72" aria-hidden="true"><rect x="3" y="3" width="66" height="66" rx="18" fill="#FFFFFF" stroke="#0B1033" stroke-width="3"/><g stroke="#0B1033" stroke-width="2.5"><path d="M14 29h44M14 43h44M29 14v44M43 14v44"/></g><circle cx="21.5" cy="21.5" r="5" fill="#FFC22E"/><path d="M36 16.5a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2F5BFF"/><circle cx="50.5" cy="36" r="5" fill="#FFC22E"/><path d="M21.5 31a5 5 0 1 0 0 10a4 4 0 0 1 0-10z" fill="#2F5BFF"/><circle cx="36" cy="50.5" r="5" fill="#FFC22E"/></svg>
+     <div><h3>LunoGrid</h3><div class="sub">Logic Puzzles</div></div>
+    </div>
+    <div class="chips"><span class="chip red">Puzzle game</span></div>
+    <ul class="ck"><li>Grid-based logic puzzles that train your brain</li><li>Fill the grid by following the clues</li><li>Play at your own pace, one puzzle at a time</li></ul>
+    <div class="foot">
+     <a class="btn btn-dark" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.tangogame"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+     <a href="privacy/lunogrid.html">Privacy policy</a>
+    </div>
+   </article>
+   <article class="card">
+    <div class="app-top">
+     <svg width="64" height="64" viewBox="0 0 72 72" aria-hidden="true"><rect x="3" y="3" width="66" height="66" rx="18" fill="#10865A"/><path d="M22 14h28v40l-4.7-4-4.7 4-4.6-4-4.7 4-4.6-4-4.7 4z" fill="#FFFFFF" stroke="#0B1033" stroke-width="2.5" stroke-linejoin="round"/><g fill="#0B1033"><rect x="27" y="22" width="18" height="3" rx="1.5"/><rect x="27" y="29" width="14" height="3" rx="1.5" opacity=".4"/><rect x="27" y="36" width="16" height="3" rx="1.5" opacity=".4"/></g></svg>
+     <div><h3>ScanSpend</h3><div class="sub">Receipt budget scanner</div></div>
+    </div>
+    <div class="chips"><span class="chip green">Tools</span><span class="chip green">Works offline</span></div>
+    <ul class="ck"><li>Scan receipts with on-device text recognition (OCR)</li><li>Set budgets and track where your money goes</li><li>Reminders, exports and backups</li><li>Your receipts stay on your phone</li></ul>
+    <div class="foot">
+     <a class="btn btn-dark" rel="noopener noreferrer" href="https://play.google.com/store/apps/details?id=com.abdel.receipt2budget"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>Get it on Google Play</a>
+     <a href="privacy/scanspend.html">Privacy policy</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="games" class="sec dark">
+ <div class="wrap stack">
+  <div class="games-head">
+   <div class="head">
+    <div class="eb">Web games</div>
+    <h2 class="h2">Play free, right in your browser</h2>
+    <p class="lead">Seven puzzle games with hundreds of hand-checked levels. No download, no account, and your progress stays on your device.</p>
    </div>
+   <a class="btn btn-light" href="/games/">See all games</a>
+  </div>
+  <div class="tiles">
+   <a class="tile" href="https://play.digidreamdev.com/plankwise/" rel="noopener" aria-label="Play Plankwise in your browser"><span class="ic c-plank"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><g fill="#FFFFFF"><rect x="3" y="3" width="12" height="12" rx="2"/><rect x="17" y="3" width="12" height="12" rx="2" opacity=".6"/><rect x="3" y="17" width="12" height="12" rx="2" opacity=".6"/></g></svg></span><span class="tx"><b>Plankwise</b><small>Wood block puzzle · 300 stages</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/sluicebloom/" rel="noopener" aria-label="Play Sluicebloom in your browser"><span class="ic c-sluice"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="#FFFFFF"/></svg></span><span class="tx"><b>Sluicebloom</b><small>Water garden puzzle · 1,200 levels</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/nightglint/" rel="noopener" aria-label="Play Nightglint in your browser"><span class="ic c-night"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l9 10-9 16-9-16z" fill="#FFFFFF"/><path d="M7 13h18" stroke="#6A55A0" stroke-width="2"/></svg></span><span class="tx"><b>Nightglint</b><small>Light and mirrors · 1,100 levels</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/numquill-sudoku/" rel="noopener" aria-label="Play Numquill Sudoku in your browser"><span class="ic c-num"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2"/><path d="M12 4v24M20 4v24M4 12h24M4 20h24" stroke="#FFFFFF" stroke-width="1.2" opacity=".6"/><text x="16" y="20.5" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="9" fill="#FFFFFF">9</text></svg></span><span class="tx"><b>Numquill Sudoku</b><small>Sudoku · 12 modes</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/railwright/" rel="noopener" aria-label="Play Railwright in your browser"><span class="ic c-rail"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 26V14a8 8 0 0 1 8-8h14" fill="none" stroke="#FFFFFF" stroke-width="3"/><path d="M9 26V15a5 5 0 0 1 5-5h13" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity=".6"/></svg></span><span class="tx"><b>Railwright</b><small>Train-track logic · 1,000 puzzles</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/looplume/" rel="noopener" aria-label="Play Looplume in your browser"><span class="ic c-loop"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 16a5 5 0 0 1 10 0a5 5 0 0 0 10 0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><circle cx="6" cy="16" r="2.5" fill="#FFFFFF"/><circle cx="26" cy="16" r="2.5" fill="#FFFFFF"/></svg></span><span class="tx"><b>Looplume</b><small>Thread-turning puzzle · 1,000 levels</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <a class="tile" href="https://play.digidreamdev.com/tootaway/" rel="noopener" aria-label="Play Tootaway in your browser"><span class="ic c-toot"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="12" width="22" height="9" rx="3" fill="#FFFFFF"/><path d="M9 12l3-4h8l3 4" fill="#FFFFFF"/><circle cx="10" cy="22" r="3" fill="#B96A0C" stroke="#FFFFFF" stroke-width="2"/><circle cx="22" cy="22" r="3" fill="#B96A0C" stroke="#FFFFFF" stroke-width="2"/></svg></span><span class="tx"><b>Tootaway</b><small>Car park puzzle · 1,000 levels</small></span><svg class="go" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="#3A4380"/><path d="M11 9l8 5-8 5z" fill="#FFFFFF"/></svg></a>
+   <div class="tile soon"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="#9AA5D1" stroke-width="2" stroke-linecap="round"/></svg></span><span class="tx"><b>Action and racing</b><small>Coming soon</small></span></div>
   </div>
  </div>
 </section>
 
-<style>
-#follow .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
-.links2{display:grid;gap:14px}
-.lk{display:flex;align-items:center;gap:16px;min-height:64px;padding:14px 20px;background:var(--card);border:3px solid var(--line);border-radius:20px;text-decoration:none;font-weight:800;box-shadow:5px 5px 0 var(--k)}
-.lk:hover{transform:translate(-2px,-2px)}
-.lk svg{flex:none;width:34px;height:34px}
-.lk small{display:block;font-weight:600;color:var(--soft);font-size:14px;overflow-wrap:anywhere}
-@media(max-width:820px){#follow .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="follow" class="band">
- <div class="wrap">
+<section id="workshop" class="sec">
+ <div class="wrap stack">
+  <div class="head">
+   <div class="eb">In the workshop</div>
+   <h2 class="h2">What we are building next</h2>
+  </div>
+  <div class="grid">
+   <article class="card mini">
+    <div class="status"><i></i>In development</div>
+    <h3>Math Easy</h3>
+    <p>An AI helper that walks students of every level through math exercises, in a way that's fun. Working name, may change before launch.</p>
+   </article>
+   <article class="card mini">
+    <div class="status next"><i></i>Up next</div>
+    <h3>Action and racing for the web</h3>
+    <p>New browser games are getting their final checks. Follow us on YouTube to hear when they land.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="studio" class="sec studio">
+ <div class="wrap split">
+  <div class="head">
+   <div class="eb">Studio</div>
+   <h2 class="h2">An independent studio from Morocco</h2>
+   <p class="lead">DigiDreamDev makes small, focused apps and games you'll actually open again, for Android phones and for the web.</p>
+  </div>
+  <div class="pr">
+   <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" fill="none" stroke="#2F5BFF" stroke-width="2" stroke-linejoin="round"/></svg></span><div><h3>Privacy first</h3><p>ScanSpend reads receipts on your phone and works offline. Our web games keep your progress on your own device.</p></div></div>
+   <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z" fill="none" stroke="#2F5BFF" stroke-width="2" stroke-linejoin="round"/></svg></span><div><h3>Original work</h3><p>Every game, icon and illustration is an original work of DigiDreamDev.</p></div></div>
+   <div><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="none" stroke="#2F5BFF" stroke-width="2" stroke-linejoin="round"/></svg></span><div><h3>Free to start</h3><p>Every app is free to download, and every web game is free to play.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="support" class="sec">
+ <div class="wrap card help">
   <div>
-   <h2>Come along for the ride</h2>
-   <p class="lead" style="margin-bottom:0">Get updates, behind-the-scenes builds and first looks at new apps. Got an idea, a bug or a kind word? Send it over.</p>
+   <div class="eb">Support</div>
+   <h2>Need a hand?</h2>
+   <p>Questions, bug reports and ideas all go to one inbox. Tell us the app or game and your device.</p>
+   <a class="btn btn-primary" href="mailto:support@digidreamdev.com?subject=DigiDreamDev%20support"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>support@digidreamdev.com</a>
   </div>
-  <div class="links2">
-   <a rel="noopener noreferrer" class="lk" style="--k:#ff5a5f" href="https://www.youtube.com/channel/UClbBuCt9K_Aao-co6GDkFWw"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="2" y="6" width="30" height="22" rx="7" fill="#ff5a5f" stroke="currentColor" stroke-width="2.5"/><path d="M14 12l8 5-8 5z" fill="#fff"/></svg><span>YouTube channel<small>Videos and app trailers</small></span></a>
-   <a rel="noopener noreferrer" class="lk" style="--k:#19c37d" href="https://play.google.com/store/apps/dev?id=9113152413869140221"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M7 4l20 13L7 30z" fill="#19c37d" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg><span>DigiDreamDev on Google Play<small>Every app in one place</small></span></a>
-   <a class="lk" style="--k:#2f5bff" href="mailto:support@digidreamdev.com"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="7" width="28" height="20" rx="5" fill="#2f5bff" stroke="currentColor" stroke-width="2.5"/><path d="M5 10l12 9 12-9" fill="none" stroke="#fff" stroke-width="2.5"/></svg><span>Email<small>support@digidreamdev.com</small></span></a>
+  <div>
+   <h3>Privacy policies</h3>
+   <a href="privacy/astrolens.html">AstroLens</a>
+   <a href="privacy/lunogrid.html">LunoGrid</a>
+   <a href="privacy/scanspend.html">ScanSpend</a>
+   <a href="privacy/bunbreak.html">Bunbreak</a>
+  </div>
+  <div>
+   <h3>Follow along</h3>
+   <a rel="noopener noreferrer" href="https://www.youtube.com/channel/UClbBuCt9K_Aao-co6GDkFWw">YouTube channel</a>
+   <a rel="noopener noreferrer" href="https://play.google.com/store/apps/dev?id=9113152413869140221">DigiDreamDev on Google Play</a>
+   <a href="/games/">All web games</a>
   </div>
  </div>
 </section>
+</main>
 
-<style>
-footer{background:var(--ink);color:var(--bg);padding:26px max(5vw,16px)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600}
-footer a{color:var(--bg)}
-</style>
-<footer>
+<footer class="dark site-foot">
  <div class="wrap">
-  <span>© <span id="yr">2026</span> DigiDreamDev · Morocco</span>
-  <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="mailto:support@digidreamdev.com?subject=DigiDreamDev%20app%20support">App support</a><span>Privacy: <a href="privacy/astrolens.html">AstroLens</a> · <a href="privacy/lunogrid.html">LunoGrid</a> · <a href="privacy/scanspend.html">ScanSpend</a> · <a href="privacy/bunbreak.html">Bunbreak</a></span><a href="#top">Back to top</a></span>
+  <a class="brand" href="#top" aria-label="Back to top"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><path fill="#3D6BFF" fill-rule="evenodd" d="M17 5h5a15 15 0 0 1 0 30h-5zM22 12a8 8 0 0 1 0 16z"/><g fill="#3D6BFF"><rect x="10" y="10" width="5" height="5"/><rect x="5" y="16" width="4" height="4" opacity=".75"/><rect x="11" y="19" width="3" height="3" opacity=".55"/><rect x="2" y="23" width="3" height="3" opacity=".4"/></g></svg>DigiDreamDev</a>
+  <div class="fl"><span>© <span id="yr">2026</span> DigiDreamDev · Morocco. All rights reserved.</span><a href="mailto:support@digidreamdev.com?subject=DigiDreamDev%20app%20support">App support</a></div>
  </div>
 </footer>
 
-<script src="assets/site.js?v=2"></script>
+<script src="assets/site.js?v=3"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d3600df3b50e47ce955a4cf32cab3752"}'></script>
 </body>
 </html>
