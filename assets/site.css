@@ -170,3 +170,43 @@ a.tile:hover{border-color:var(--blue-lt);color:#fff}
 .lost p{color:var(--muted)}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* small screens and tablets (2026-12-22) */
+.btn{max-width:100%;text-align:center;line-height:1.25;padding-block:12px}
+@media (max-width:760px){
+ .nav{padding-block:10px}
+ .nav .btn{display:none}
+ .links{width:100%;justify-content:space-between;gap:4px 16px}
+ .hero .sec{padding-top:32px}
+ .copy{gap:20px}
+ .lead{font-size:17px}
+ .ctas .btn{flex:1 1 200px;justify-content:center}
+ .card{padding:22px}
+ .gcard{padding:0}
+ .gcard .gb{padding:18px 20px 20px}
+ .stack{gap:28px}
+ .split{gap:32px}
+ .facts{gap:12px 28px}
+ .facts dt{font-size:24px}
+}
+@media (max-width:520px){
+ .hero h1{font-size:36px}
+ .art{height:430px;max-width:360px}
+ .phone{transform:translateX(-50%) scale(.84);transform-origin:top center}
+ .fa{width:140px;top:56px;padding:12px}
+ .fa svg{width:116px;height:auto}
+ .fb{width:164px;bottom:40px;padding:12px}
+ .sw i{width:13px;height:13px}
+ .tile{padding:12px}
+ .thumb{width:72px;height:54px}
+ .foot{flex-direction:column;align-items:flex-start}
+ .foot .btn{width:100%;justify-content:center}
+ .help .btn{align-self:stretch;justify-content:center}
+ .site-foot .wrap{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:360px){
+ .fa,.fb{display:none}
+}
+@media (min-width:1600px){
+ .wrap{max-width:1320px}
+}
