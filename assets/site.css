@@ -242,3 +242,4 @@ a.tile:hover{border-color:var(--blue-lt);color:#fff}
 .jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .jump a{padding:8px 16px;border-radius:999px;border:1px solid var(--edge);color:#EEF1FF;text-decoration:none;font-weight:600;font-size:15px}
 .jump a:hover{border-color:var(--blue-lt);color:#fff}
+.ea{display:inline-block;align-self:flex-start;padding:3px 10px;border-radius:999px;background:#FFF4D6;color:#7A5200;font:700 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}
