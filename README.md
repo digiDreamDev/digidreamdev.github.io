@@ -13,7 +13,8 @@ Plain static HTML, one stylesheet and one small JS file. No build step. Served b
 | `CNAME` | `digidreamdev.com` (GitHub Pages custom domain). Never delete it. |
 | `app-ads.txt` | AdMob authorized sellers file (must stay at the root) |
 | `404.html` | Page for broken links |
-| `sitemap.xml`, `robots.txt` | For Google. Add every new page to `sitemap.xml`. |
+| `sitemap.xml`, `robots.txt` | For search engines. Add every new page to `sitemap.xml`; `<lastmod>` = the day that page's own text last changed, never the build day. |
+| `.github/workflows/indexnow.yml` | After each deploy, tells Bing and other IndexNow engines which pages have a new `<lastmod>`. The key file at the root is public by design; don't delete it. |
 
 ## Rules
 - Public repo: no secrets, keys, personal emails or big media. Contact address on the site is `support@digidreamdev.com`.

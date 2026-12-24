@@ -1,0 +1,45 @@
+# Tells Bing and the other IndexNow search engines which pages changed, after each deploy.
+# "Changed" = pages whose <lastmod> in sitemap.xml differs from the last time this job succeeded
+# (first run: pages changed in the last 2 days). Nothing changed = nothing sent.
+# The key is public by design: it is the name and content of the .txt file at the site root.
+name: IndexNow
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment", "pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send changed pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --quiet https://github.com/aelharraj/digidreamdev.github.io.git site
+          cd site
+          base=$(gh api "repos/aelharraj/digidreamdev.github.io/actions/workflows/indexnow.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
+          echo "last success: ${base:-none}"
+          : > /tmp/old.xml
+          if [ -n "$base" ]; then git show "$base:sitemap.xml" > /tmp/old.xml; fi
+          python3 - <<'PY'
+          import datetime, json, re, urllib.request
+          KEY, HOST = "10b22ce4ffc6b26380f12e067ec0a180", "digidreamdev.com"
+          read = lambda p: dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", open(p, encoding="utf-8").read()))
+          new, old = read("sitemap.xml"), read("/tmp/old.xml")
+          if old:
+              urls = [u for u in new if new[u] != old.get(u)] + [u for u in old if u not in new]
+          else:
+              since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)).strftime("%Y-%m-%d")
+              urls = [u for u in new if new[u] >= since]
+          print(len(urls), "changed pages", *urls, sep="\n")
+          if urls:
+              body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+              print("IndexNow answered", urllib.request.urlopen(req, timeout=60).status)
+          PY
