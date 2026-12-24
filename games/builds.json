@@ -1,0 +1,27 @@
+{
+ "about": "The game build each page in this folder was written for. Compare with https://play.digidreamdev.com/builds.json: a difference means the page needs a look.",
+ "games": {
+  "flip-and-float": "49896b12b4bb0cc8",
+  "fluff-push": "1d9fec77967bf43a",
+  "grand-transit": "04fade88d36ae83f",
+  "looplume": "83b96c22ffd80214",
+  "microrush": "3aa70c33440bb405",
+  "nibbleway": "3520feb7755434b8",
+  "nightglint": "5ea5f2ee7e94a26f",
+  "numquill-sudoku": "6f8fc7fe17278f38",
+  "pairpond": "a83ff9ca2f6ef852",
+  "plankwise": "cdbe569d39b8ad7c",
+  "pop-pier": "379eda0ffd3dbf7f",
+  "puff-and-fly": "86ff689183e2c816",
+  "puffi-beats": "628e2f21637a7d55",
+  "puffi-pile": "93a42a9ee48ec63d",
+  "puffi-roll": "56b95dac1619916f",
+  "quiltwise": "bcf02210f896825d",
+  "railwright": "dc3025097a46f06c",
+  "saltline-rally": "ab76c2e0f6235d6f",
+  "sluicebloom": "b4d35e4aca84b0cc",
+  "spoolway": "20388a140068c8d1",
+  "tootaway": "925a2e77f16ea78d",
+  "vesperfall": "edfa9d862daf3253"
+ }
+}

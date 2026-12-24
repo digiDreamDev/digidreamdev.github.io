@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://cloudflareinsights.com https://sitepulse-5oa.pages.dev; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="pulse" content="https://sitepulse-5oa.pages.dev/e">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluff Push: Sokoban-style crate puzzle, free | DigiDreamDev</title>
+<meta name="description" content="Push crates onto flower pads as big Puffi, slip under arches as little Puffi. The rules of Fluff Push, how it differs from Sokoban, and how not to get stuck.">
+<meta name="theme-color" content="#070B22">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DigiDreamDev">
+<meta property="og:title" content="Fluff Push: Sokoban-style crate puzzle, free">
+<meta property="og:description" content="Push crates onto flower pads as big Puffi, slip under arches as little Puffi. The rules of Fluff Push, how it differs from Sokoban, and how not to get stuck.">
+<meta property="og:url" content="https://digidreamdev.com/games/fluff-push/">
+<meta property="og:image" content="https://digidreamdev.com/assets/games/share/fluff-push.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://digidreamdev.com/games/fluff-push/">
+<link rel="icon" href="../../favicon.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "VideoGame", "@id": "https://digidreamdev.com/games/fluff-push/#game", "name": "Fluff Push", "description": "Push crates onto flower pads as big Puffi, slip under arches as little Puffi. The rules of Fluff Push, how it differs from Sokoban, and how not to get stuck.", "url": "https://digidreamdev.com/games/fluff-push/", "image": "https://digidreamdev.com/assets/games/share/fluff-push.jpg", "genre": "Puzzle", "gamePlatform": ["Web browser"], "applicationCategory": "Game", "operatingSystem": "Any", "playMode": "https://schema.org/SinglePlayer", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "@id": "https://digidreamdev.com/#organization", "name": "DigiDreamDev", "url": "https://digidreamdev.com/"}, "potentialAction": {"@type": "PlayAction", "target": "https://play.digidreamdev.com/fluff-push/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://digidreamdev.com/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://digidreamdev.com/games/"}, {"@type": "ListItem", "position": 3, "name": "Fluff Push", "item": "https://digidreamdev.com/games/fluff-push/"}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css?v=6">
+<link rel="stylesheet" href="../../assets/games.css?v=1">
+</head>
+<body>
+
+<header id="top" class="dark hero page-head">
+ <nav class="nav" aria-label="Main">
+  <div class="wrap">
+   <a class="brand" href="../../" aria-label="DigiDreamDev home"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path fill="#3D6BFF" fill-rule="evenodd" d="M17 5h5a15 15 0 0 1 0 30h-5zM22 12a8 8 0 0 1 0 16z"/><g fill="#3D6BFF"><rect x="10" y="10" width="5" height="5"/><rect x="5" y="16" width="4" height="4" opacity=".75"/><rect x="11" y="19" width="3" height="3" opacity=".55"/><rect x="2" y="23" width="3" height="3" opacity=".4"/></g></svg>DigiDreamDev</a>
+   <div class="links"><a href="../../#apps">Apps</a><a href="../../games/">Games</a><a href="../../#studio">Studio</a><a href="../../#support">Support</a></div>
+   <a class="btn btn-light" rel="noopener noreferrer" href="https://play.google.com/store/apps/dev?id=9113152413869140221"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>All apps on Google Play</a>
+   <details class="menu"><summary aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary><div class="menu-panel"><a href="../../#apps">Apps</a><a href="../../games/">Games</a><a href="../../#studio">Studio</a><a href="../../#support">Support</a><a rel="noopener noreferrer" href="https://play.google.com/store/apps/dev?id=9113152413869140221">All apps on Google Play</a></div></details>
+  </div>
+ </nav>
+ <div class="sec">
+  <div class="wrap">
+   <div class="crumbs"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../">Games</a><span aria-hidden="true">/</span><span>Fluff Push</span></div>
+   <div class="gp-top wide">
+    <div class="copy">
+     <div class="eb kicker"><i></i>Crate pushing puzzle</div>
+     <h1>Fluff Push, a crate puzzle with two sizes</h1>
+     <p class="lead">Big Puffi pushes crates. Little Puffi is too light for that, but fits under arches. Swap between the two to cover every flower pad and open the gate.</p>
+     <div class="ctas"><a class="btn btn-primary" href="https://play.digidreamdev.com/fluff-push/" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>Play now</a><a class="btn btn-ghost" href="#how">How to play</a></div>
+     <p class="gp-ctl"><b>Controls:</b> Swipe or use the arrow buttons; arrows or WASD on a keyboard. The PUFF button changes size.</p>
+    </div>
+    <img class="gp-shot" src="../../assets/games/wide/fluff-push.webp" width="1200" height="508" fetchpriority="high" alt="Puffi pushing a crate in a garden in Fluff Push">
+   </div>
+  </div>
+ </div>
+</header>
+
+<main class="sec">
+ <div class="gp-body">
+  <section id="how">
+   <h2>How to play Fluff Push</h2>
+   <ol>
+    <li>Walk into a crate as big Puffi to push it one square. You can’t pull, and you can’t push two at once.</li>
+    <li>Press PUFF to let the air out. Little Puffi walks under arches where crates and big Puffi can’t go.</li>
+    <li>Put a crate on every flower pad. The flowers bloom and the gate opens.</li>
+    <li>Walk out through the gate. The fewest possible steps gives three stars.</li>
+   </ol>
+  </section>
+  <section>
+   <h2>What’s different from Sokoban</h2>
+   <p class="in">The pushing is the classic warehouse puzzle. The size change is what makes these gardens their own thing.</p>
+   <ul>
+    <li>In Sokoban you walk around a crate to reach its other side. Here the way round often leads under an arch, so you have to shrink first.</li>
+    <li>You can’t puff up while you’re under an arch. Step out on the far side first, and make sure that square is free.</li>
+    <li>A crate in a corner is stuck for good, as in any crate puzzle. Before each push, ask whether you could still get behind it afterwards.</li>
+    <li>The last flower isn’t the end: you still have to walk to the gate, so don’t wall yourself in.</li>
+   </ul>
+  </section>
+  <section>
+   <h2>New garden pieces</h2>
+   <ul>
+    <li><strong>Holes</strong> swallow a crate, and that’s useful: a filled hole is floor.</li>
+    <li><strong>Little crates</strong> are light enough for little Puffi to push, and they fit under arches too.</li>
+    <li><strong>Ice</strong> makes crates slide until something stops them. Puffi slides on it as well.</li>
+    <li><strong>Switch doors</strong> are open only while Puffi or a crate stands on the switch.</li>
+   </ul>
+  </section>
+  <section>
+   <h2>Tips</h2>
+   <ul>
+    <li>Decide which crate belongs to which pad before you move anything.</li>
+    <li>Work backwards. From which side does the last push onto the pad come? That’s where you need to stand.</li>
+    <li>On ice, look for the thing that will stop the crate, not for the pad.</li>
+    <li>Undo goes back step by step. The hint makes the next right step for you.</li>
+   </ul>
+  </section>
+  <div class="gp-cta"><b>Free, in your browser, no account.</b><a class="btn btn-primary" href="https://play.digidreamdev.com/fluff-push/" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l14 9-14 9z" fill="currentColor"/></svg>Play Fluff Push</a></div>
+  <section>
+   <h2>If you like Fluff Push</h2>
+   <div class="gp-rel">
+    <a href="../flip-and-float/"><img src="../../assets/games/flip-and-float.webp" width="560" height="420" loading="lazy" alt=""><span>Flip &amp; Float<small>Room-turning puzzle</small></span></a>
+    <a href="../puffi-pile/"><img src="../../assets/games/puffi-pile.webp" width="560" height="420" loading="lazy" alt=""><span>Puffi Pile<small>Stacking game</small></span></a>
+    <a href="../railwright/"><img src="../../assets/games/railwright.webp" width="560" height="420" loading="lazy" alt=""><span>Railwright<small>Train track logic puzzle</small></span></a>
+   </div>
+  </section>
+ </div>
+</main>
+
+<footer class="dark site-foot">
+ <div class="wrap">
+  <a class="brand" href="../../"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><path fill="#3D6BFF" fill-rule="evenodd" d="M17 5h5a15 15 0 0 1 0 30h-5zM22 12a8 8 0 0 1 0 16z"/><g fill="#3D6BFF"><rect x="10" y="10" width="5" height="5"/><rect x="5" y="16" width="4" height="4" opacity=".75"/><rect x="11" y="19" width="3" height="3" opacity=".55"/><rect x="2" y="23" width="3" height="3" opacity=".4"/></g></svg>DigiDreamDev</a>
+  <div class="fl"><span>© 2026 DigiDreamDev. All rights reserved.</span><a href="../../terms/">Terms of service</a><a href="../../#support">Support</a><a href="mailto:support@digidreamdev.com">support@digidreamdev.com</a></div>
+ </div>
+</footer>
+
+<script defer src="/assets/pulse.js?v=1"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d3600df3b50e47ce955a4cf32cab3752"}'></script>
+</body>
+</html>
