@@ -21,9 +21,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git clone --quiet https://github.com/aelharraj/digidreamdev.github.io.git site
+          git clone --quiet "https://github.com/$GITHUB_REPOSITORY.git" site
           cd site
-          base=$(gh api "repos/aelharraj/digidreamdev.github.io/actions/workflows/indexnow.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
+          base=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/indexnow.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
           echo "last success: ${base:-none}"
           : > /tmp/old.xml
           if [ -n "$base" ]; then git show "$base:sitemap.xml" > /tmp/old.xml; fi
